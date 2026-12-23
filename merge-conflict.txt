@@ -1,1 +1,1 @@
-This file is for merge conflict.
+This line will create megre conflict.
