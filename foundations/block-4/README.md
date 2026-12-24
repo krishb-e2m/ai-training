@@ -115,4 +115,4 @@ docker compose up --build
 
 ## Public URL
 
-To be added after deployment.
+[https://ai-training-eight-nu.vercel.app/](https://ai-training-eight-nu.vercel.app/)
